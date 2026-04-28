@@ -1,0 +1,212 @@
+[
+  {
+    "id": "START",
+    "type": "start",
+    "next": "Q1"
+  },
+
+  {
+    "id": "Q1",
+    "type": "question",
+    "text": "How would you describe your day overall?",
+    "options": {
+      "Productive and focused": "Q2A",
+      "Okay, could have been better": "Q2B",
+      "Difficult and draining": "R1_BAD"
+    }
+  },
+
+  {
+    "id": "Q2A",
+    "type": "question",
+    "text": "Did you complete what you planned?",
+    "options": {
+      "Yes, fully": "Q3A",
+      "Partially": "R_PARTIAL",
+      "No": "R_NOT_DONE"
+    }
+  },
+
+  {
+    "id": "Q3A",
+    "type": "question",
+    "text": "When something went wrong, what did you do?",
+    "options": {
+      "Tried to fix it immediately": "Q4A",
+      "Delayed action": "R_DELAY",
+      "Ignored or blamed others": "R_BLAME"
+    }
+  },
+
+  {
+    "id": "Q4A",
+    "type": "question",
+    "text": "Did you take ownership of your mistakes?",
+    "options": {
+      "Yes, fully accepted and learned": "R_STRONG",
+      "Partially": "R_GROW",
+      "No": "R_BLAME"
+    }
+  },
+
+  {
+    "id": "Q2B",
+    "type": "question",
+    "text": "Did you complete what you planned?",
+    "options": {
+      "Yes": "R_OK",
+      "Partially": "R_PARTIAL",
+      "No": "R_NOT_DONE"
+    }
+  },
+
+  {
+    "id": "R_STRONG",
+    "type": "reflection",
+    "text": "Strong ownership. Keep this energy.",
+    "next": "Q5"
+  },
+
+  {
+    "id": "R_GROW",
+    "type": "reflection",
+    "text": "You are growing. Act faster tomorrow.",
+    "next": "Q5"
+  },
+
+  {
+    "id": "R_BLAME",
+    "type": "reflection",
+    "text": "Take responsibility. Small changes matter.",
+    "next": "Q5"
+  },
+
+  {
+    "id": "R_PARTIAL",
+    "type": "reflection",
+    "text": "Partial completion. Plan better tomorrow.",
+    "next": "Q5"
+  },
+
+  {
+    "id": "R_NOT_DONE",
+    "type": "reflection",
+    "text": "Try breaking tasks into smaller steps.",
+    "next": "Q5"
+  },
+
+  {
+    "id": "R_DELAY",
+    "type": "reflection",
+    "text": "You delayed action. Try acting sooner.",
+    "next": "Q5"
+  },
+
+  {
+    "id": "R_OK",
+    "type": "reflection",
+    "text": "Mixed day but effort was present.",
+    "next": "Q5"
+  },
+
+  {
+    "id": "R1_BAD",
+    "type": "reflection",
+    "text": "Tough day. Reset and start fresh tomorrow.",
+    "next": "Q5"
+  },
+
+  {
+    "id": "Q5",
+    "type": "question",
+    "text": "How much did you help others today?",
+    "options": {
+      "Proactively helped": "Q6A",
+      "Helped when asked": "R_HELP",
+      "Focused only on myself": "R_SELF"
+    }
+  },
+
+  {
+    "id": "Q6A",
+    "type": "question",
+    "text": "Did you share knowledge?",
+    "options": {
+      "Yes": "R_HELP_STRONG",
+      "No": "R_HELP_GROW"
+    }
+  },
+
+  {
+    "id": "R_HELP_STRONG",
+    "type": "reflection",
+    "text": "Great contribution. You helped others grow.",
+    "next": "Q8"
+  },
+
+  {
+    "id": "R_HELP_GROW",
+    "type": "reflection",
+    "text": "Try sharing more knowledge tomorrow.",
+    "next": "Q8"
+  },
+
+  {
+    "id": "R_HELP",
+    "type": "reflection",
+    "text": "You helped when needed. Try being proactive.",
+    "next": "Q8"
+  },
+
+  {
+    "id": "R_SELF",
+    "type": "reflection",
+    "text": "Try helping at least one person tomorrow.",
+    "next": "Q8"
+  },
+
+  {
+    "id": "Q8",
+    "type": "question",
+    "text": "When you faced a problem, who did you think about first?",
+    "options": {
+      "Customer": "R_AWARE",
+      "Team": "R_GROW_AWARE",
+      "Only myself": "R_LOW_AWARE"
+    }
+  },
+
+  {
+    "id": "R_AWARE",
+    "type": "reflection",
+    "text": "High awareness. You think beyond yourself.",
+    "next": "SUMMARY"
+  },
+
+  {
+    "id": "R_GROW_AWARE",
+    "type": "reflection",
+    "text": "Good team awareness. Improve further.",
+    "next": "SUMMARY"
+  },
+
+  {
+    "id": "R_LOW_AWARE",
+    "type": "reflection",
+    "text": "Try thinking beyond yourself tomorrow.",
+    "next": "SUMMARY"
+  },
+
+  {
+    "id": "SUMMARY",
+    "type": "summary",
+    "text": "Reflection complete. You worked on responsibility, contribution and awareness.",
+    "next": "END"
+  },
+
+  {
+    "id": "END",
+    "type": "end",
+    "text": "See you tomorrow!"
+  }
+]
